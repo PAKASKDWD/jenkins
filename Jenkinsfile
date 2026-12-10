@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = "skdwd54@gmail.com/spring-jenkins"
+        DOCKER_IMAGE = "kickspace/spring-jenkins"
         SERVER_IP = "52.78.80.236"
         CONTAINER_NAME = "spring-jenkins"
     }
